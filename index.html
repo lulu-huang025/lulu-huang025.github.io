@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lulu Huang | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio website for Lulu Huang featuring software, data, and machine learning projects."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="ambient ambient-one"></div>
+      <div class="ambient ambient-two"></div>
+
+      <header class="topbar">
+        <a class="brand" href="#home">Lulu Huang</a>
+        <nav class="nav">
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main id="home">
+        <section class="hero section reveal">
+          <div class="hero-copy">
+            <p class="eyebrow">Software-oriented engineer</p>
+            <h1>
+              Building reliable systems across data, machine learning, and
+              validation workflows.
+            </h1>
+            <p class="hero-text">
+              I am Lulu Huang, an engineering graduate focused on practical
+              software work: data pipelines, debugging, QA-minded validation,
+              and machine learning systems that need to behave in the real
+              world.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects">See Projects</a>
+              <a
+                class="button button-secondary"
+                href="https://github.com/lulu-huang025"
+                target="_blank"
+                rel="noreferrer"
+              >
+                GitHub Profile
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-panel">
+            <div class="identity-card">
+              <div class="identity-top">
+                <img
+                  src="https://avatars.githubusercontent.com/u/188191356?v=4"
+                  alt="GitHub profile avatar for Lulu Huang"
+                />
+                <div>
+                  <p class="card-label">Now focused on</p>
+                  <h2>QA, data systems, and implementation roles</h2>
+                </div>
+              </div>
+              <dl class="stats-grid">
+                <div>
+                  <dt>Base</dt>
+                  <dd>Toronto</dd>
+                </div>
+                <div>
+                  <dt>Degree</dt>
+                  <dd>M.Eng. ECE</dd>
+                </div>
+                <div>
+                  <dt>Repos</dt>
+                  <dd>3 public</dd>
+                </div>
+                <div>
+                  <dt>Strength</dt>
+                  <dd>Debugging</dd>
+                </div>
+              </dl>
+            </div>
+          </aside>
+        </section>
+
+        <section class="section intro reveal">
+          <div class="section-heading">
+            <p class="eyebrow">What I bring</p>
+            <h2>Structured problem solving with a builder's mindset</h2>
+          </div>
+          <div class="intro-grid">
+            <article class="feature-card">
+              <h3>Data reliability</h3>
+              <p>
+                I build pipelines and validation steps that keep messy,
+                real-world data usable and traceable.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>ML with constraints</h3>
+              <p>
+                I enjoy turning models into something efficient, testable, and
+                closer to deployment.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Cross-layer debugging</h3>
+              <p>
+                From simulation outputs to system behavior, I like isolating the
+                why behind failures.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="projects" class="section reveal">
+          <div class="section-heading">
+            <p class="eyebrow">Selected work</p>
+            <h2>Projects that show how I think and ship</h2>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card project-featured">
+              <div class="project-header">
+                <span class="project-type">Data engineering</span>
+                <span class="project-date">Feb 2024 - Apr 2024</span>
+              </div>
+              <h3>Real-time Big Data Processing and Analysis</h3>
+              <p>
+                Built a batch-plus-streaming analytics pipeline for live data
+                ingestion, monitoring, and anomaly visibility.
+              </p>
+              <ul class="tag-list">
+                <li>Hadoop</li>
+                <li>Spark</li>
+                <li>Azure Event Hubs</li>
+                <li>Stream Analytics</li>
+                <li>Power BI</li>
+              </ul>
+              <p class="project-impact">
+                Added validation and error-handling logic that helped maintain
+                99.9% data integrity during ingestion.
+              </p>
+            </article>
+
+            <article class="project-card">
+              <div class="project-header">
+                <span class="project-type">Machine learning</span>
+                <span class="project-date">Jun 2024 - Aug 2024</span>
+              </div>
+              <h3>Stock Return Prediction Project</h3>
+              <p>
+                Compared ARIMA and LSTM forecasting against classical baselines
+                and evaluated strategies with realistic trading assumptions.
+              </p>
+              <ul class="tag-list">
+                <li>Python</li>
+                <li>LSTM</li>
+                <li>ARIMA</li>
+                <li>Backtesting</li>
+                <li>Automation</li>
+              </ul>
+            </article>
+
+            <article class="project-card">
+              <div class="project-header">
+                <span class="project-type">Security analytics</span>
+                <span class="project-date">Feb 2024 - Apr 2024</span>
+              </div>
+              <h3>Network Intrusion Detection Using ML</h3>
+              <p>
+                Designed a Chi-SVM pipeline with feature selection and efficient
+                optimization for high-concurrency traffic scenarios.
+              </p>
+              <ul class="tag-list">
+                <li>Python</li>
+                <li>SVM</li>
+                <li>Feature selection</li>
+                <li>SGD</li>
+              </ul>
+            </article>
+
+            <article class="project-card">
+              <div class="project-header">
+                <span class="project-type">Decision systems</span>
+                <span class="project-date">Oct 2023 - Dec 2023</span>
+              </div>
+              <h3>AccidentGuard</h3>
+              <p>
+                Created a traffic safety and emergency response optimization
+                workflow using spatiotemporal forecasting and reinforcement
+                learning ideas.
+              </p>
+              <ul class="tag-list">
+                <li>Forecasting</li>
+                <li>Optimization</li>
+                <li>Multi-source data</li>
+                <li>RL</li>
+              </ul>
+            </article>
+
+            <article class="project-card">
+              <div class="project-header">
+                <span class="project-type">Model deployment</span>
+                <span class="project-date">Aug 2022 - Sep 2022</span>
+              </div>
+              <h3>CNN Compression for FPGA-ready Inference</h3>
+              <p>
+                Built image-classification models in PyTorch, then optimized
+                them through pruning, quantization, and Huffman coding.
+              </p>
+              <ul class="tag-list">
+                <li>PyTorch</li>
+                <li>CNN</li>
+                <li>Quantization</li>
+                <li>HLS</li>
+              </ul>
+              <p class="project-impact">
+                Improved compute efficiency by 18% and reduced memory usage by
+                35% in the deployment workflow.
+              </p>
+            </article>
+
+            <article class="project-card github-card">
+              <div class="project-header">
+                <span class="project-type">GitHub</span>
+                <span class="project-date">Live profile</span>
+              </div>
+              <h3>Public repositories</h3>
+              <p>
+                A quick path into my code experiments, profile site, and
+                ongoing technical exploration.
+              </p>
+              <div class="repo-links">
+                <a
+                  href="https://github.com/lulu-huang025/bioA2"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  bioA2
+                </a>
+                <a
+                  href="https://github.com/lulu-huang025/jianpu-ai-singer"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  jianpu-ai-singer
+                </a>
+                <a
+                  href="https://github.com/lulu-huang025/lulu-huang025.github.io"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  lulu-huang025.github.io
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="experience" class="section reveal">
+          <div class="section-heading">
+            <p class="eyebrow">Experience</p>
+            <h2>Research work that sharpened systems thinking</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-mark"></div>
+              <div>
+                <p class="timeline-date">Nov 2022 - Feb 2023</p>
+                <h3>Research Assistant, Optical Communication Lab</h3>
+                <p>
+                  Built DSP and signal-processing workflows in MATLAB and
+                  Python, then compared theoretical models, simulations, and
+                  measured data to diagnose end-to-end issues.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-mark"></div>
+              <div>
+                <p class="timeline-date">Aug 2022 - Sep 2022</p>
+                <h3>Undergraduate Research Intern, Advanced Imaging Lab</h3>
+                <p>
+                  Validated software and hardware inference flows and helped
+                  reach a 100% pass rate in functional verification.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section skills-section reveal">
+          <div class="section-heading">
+            <p class="eyebrow">Toolkit</p>
+            <h2>Technologies I use to move from idea to evidence</h2>
+          </div>
+          <div class="skills-cloud">
+            <span>Python</span>
+            <span>SQL</span>
+            <span>Java</span>
+            <span>C/C++</span>
+            <span>PyTorch</span>
+            <span>Spark</span>
+            <span>Azure Event Hubs</span>
+            <span>Power BI</span>
+            <span>Docker</span>
+            <span>Git</span>
+            <span>Debugging</span>
+            <span>Validation</span>
+          </div>
+        </section>
+
+        <section id="contact" class="section contact-section reveal">
+          <div class="contact-card">
+            <div>
+              <p class="eyebrow">Let's connect</p>
+              <h2>Interested in data systems, QA-minded engineering, or ML tooling?</h2>
+              <p>
+                I am open to software roles where reliability, implementation,
+                and structured technical communication matter.
+              </p>
+            </div>
+            <div class="contact-actions">
+              <a href="mailto:lulu.huang025@gmail.com">lulu.huang025@gmail.com</a>
+              <a
+                href="https://www.linkedin.com/in/lulu-huang-toronto"
+                target="_blank"
+                rel="noreferrer"
+              >
+                LinkedIn
+              </a>
+              <a
+                href="https://github.com/lulu-huang025"
+                target="_blank"
+                rel="noreferrer"
+              >
+                GitHub
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
